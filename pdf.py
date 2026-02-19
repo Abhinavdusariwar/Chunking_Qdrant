@@ -75,8 +75,8 @@ for section in sections:
 embed = SentenceTransformer("BAAI/bge-small-en-v1.5")
 
 client = QdrantClient(
-    url="https://444d543e-d2ee-4060-ad43-fb65b65285e0.us-east-1-1.aws.cloud.qdrant.io:6333",
-    api_key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.YXwRMD8gUEyAh7LilFfeWDCh1WaNA-zIU0FlkdnfoGY"
+    url="XXXXXXXXXXXXX",
+    api_key="XXXXXXXXXXXXXXX"
 )
 
 client.recreate_collection(
